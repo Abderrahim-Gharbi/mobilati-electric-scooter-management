@@ -2,7 +2,7 @@
 
 <p align="center">   <img src="docs/images/screen.jpeg" alt="Mobilati Platform Preview" width="100%"> </p>
 
-<p align="center">   \*\*Complete Fleet, Rental & Store Management Solution\*\*
+<p align="center">   Complete Fleet, Rental & Store Management Solution
 
 React.js · Node.js · Express.js · MySQL · REST API
 
