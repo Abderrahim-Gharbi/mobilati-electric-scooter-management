@@ -240,10 +240,10 @@ Designed for production deployment on Linux environments.
 <p align="center">   <img src="docs/images/moto_list.jpeg" alt="Mobilati Platform Preview" width="70%"> </p>
 
 ### Scooter Details
-<p align="center">   <img src="docs/images/04.png" alt="Mobilati Platform Preview" width="70%"> </p>
+<p align="center">   <img src="docs/images/04.PNG" alt="Mobilati Platform Preview" width="70%"> </p>
 
 ### Fleet Availability Calendar
-<p align="center">   <img src="docs/images/05.png" alt="Mobilati Platform Preview" width="70%"> </p>
+<p align="center">   <img src="docs/images/05.jpeg" alt="Mobilati Platform Preview" width="70%"> </p>
 
 **Core Platform Completed.**
 
