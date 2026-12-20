@@ -235,7 +235,9 @@ Designed for production deployment on Linux environments.
 
 ### Dashboard & Analytics
 <p align="center">   <img src="docs/images/dashboard.jpeg" alt="Mobilati Platform Preview" width="70%"> </p>
+
 ### Fleet Management
+<p align="center">   <img src="docs/images/moto_list.jpeg" alt="Mobilati Platform Preview" width="70%"> </p>
 
 ### Scooter Details
 
