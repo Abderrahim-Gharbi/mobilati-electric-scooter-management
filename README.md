@@ -1,6 +1,6 @@
 # Mobilati – Electric Scooter Rental & Fleet Management System
 
-\<p align="center">   \<img src="docs/images/mobilati-preview\screen.png" alt="Mobilati Platform Preview" width="100%"> \</p>
+\<p align="center">   \<img src="docs/images/screen.jpeg" alt="Mobilati Platform Preview" width="100%"> \</p>
 
 \<p align="center">   \*\*Complete Fleet, Rental & Store Management Solution\*\*
 
